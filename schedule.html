@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schedule</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="schedule">
+<header></header>
+<main>
+<h1 class="page-title">Schedule</h1>
+<p class="sub">Tick a task off and the next one is scheduled for you.</p>
+<section class="schedule-summary" aria-label="Care schedule summary">
+  <article class="schedule-stat schedule-stat-coral">
+    <span class="schedule-stat-label">Needs care</span>
+    <strong id="scheduleDue">0</strong>
+  </article>
+  <article class="schedule-stat schedule-stat-mint">
+    <span class="schedule-stat-label">Upcoming</span>
+    <strong id="scheduleUpcoming">0</strong>
+  </article>
+  <article class="schedule-stat schedule-stat-butter">
+    <span class="schedule-stat-label">Completed</span>
+    <strong id="scheduleCompleted">0</strong>
+  </article>
+</section>
+<div id="tasks"></div>
+</main>
+<script charset="UTF-8" src="js/app.js"></script>
+</body>
+</html>

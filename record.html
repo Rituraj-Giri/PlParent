@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Record</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="record">
+<header></header>
+<main>
+<h1 class="page-title">Record</h1>
+<p class="sub">Growth notes, photos and everything you’ve already done.</p>
+<div class="two">
+  <section class="panel">
+    <h2>Growth journal</h2>
+    <form id="growthForm">
+      <label for="plantSel">Plant</label><select id="plantSel" name="plant"></select>
+      <label for="note">Note *</label><textarea id="note" name="note" rows="3" placeholder="New leaf unfurled!"></textarea>
+      <div class="row">
+        <div><label for="height">Height (cm)</label><input id="height" name="height" type="number" min="0" step="0.1"></div>
+        <div><label for="photo">Photo</label><input id="photo" name="photo" type="file" accept="image/*"></div>
+      </div>
+      <p class="err" id="err"></p>
+      <button class="btn" type="submit">Save entry</button>
+    </form>
+    <div id="journal"></div>
+  </section>
+  <section class="panel">
+    <h2>Completed care</h2>
+    <div id="history"></div>
+  </section>
+</div>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>

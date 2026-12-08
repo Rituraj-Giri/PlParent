@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="home">
+<header></header>
+<main>
+<div class="home">
+  <section class="panel dark">
+    <h2>Dashboard</h2>
+    <div class="tiles">
+      <a class="tile" href="soon.html?p=Identification"><span><img src="images/identify.png" alt=""></span>Identify</a>
+      <a class="tile" href="schedule.html"><span><img src="images/schedule.png" alt=""></span>Schedule</a>
+      <a class="tile" href="record.html"><span><img src="images/record.png" alt=""></span>Record</a>
+      <a class="tile" href="my-plants.html"><span><img src="images/my-plants.png" alt=""></span>My plants</a>
+      <a class="tile" href="add-profile.html"><span><img src="images/add-profile.png" alt=""></span>Add profile</a>
+      <a class="tile" href="soon.html?p=Plant DOC"><span><img src="images/plant-doc.png" alt=""></span>Plant DOC</a>
+      <a class="tile" href="market.html"><span><img src="images/market.png" alt=""></span>Market</a>
+    </div>
+    <p class="stat"><span id="hello"></span><br><b id="due">0</b> care task(s) need you today · score <b id="score">0</b></p>
+  </section>
+  <section class="panel">
+    <h2>Ranking</h2>
+    <div id="ranking"></div>
+  </section>
+</div>
+<div class="ticker" id="ticker"></div>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>

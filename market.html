@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Market</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="market">
+<header></header>
+<main>
+  <div class="market-heading">
+    <div><p class="eyebrow">GROW · SHARE · REHOME</p><h1 class="page-title">Plant Market</h1><p class="sub">Find a new plant to love, or give one you've grown a new home.</p></div>
+    <button class="btn" type="button" id="sellJump">+ Sell a plant</button>
+  </div>
+  <div class="market-intro"><span class="market-intro-icon">🏵️</span><div><b>Every plant has a story.</b><p>Browse plants at every stage of growth. Sellers choose when their plants are ready to find a new home.</p></div></div>
+  <div class="market-tabs">
+    <button class="tab on" data-market-tab="browse">Explore plants</button>
+    <button class="tab" data-market-tab="sell">Sell a plant</button>
+    <button class="tab" data-market-tab="my">My listings</button>
+  </div>
+  <section data-market-panel="browse">
+    <div class="market-filters"><input id="marketSearch" type="search" placeholder="Search plants, species or location..."><select id="marketStageFilter"><option value="">All growth stages</option><option>Seed &amp; Germination</option><option>Seedling</option><option>Vegetative</option><option>Budding</option><option>Flowering</option><option>Fruiting &amp; Ripening</option></select></div>
+    <div class="market-grid" id="marketBrowse"></div>
+    <p class="market-footnote">Sample listings are included for demonstration. Listings you create are saved in this browser only.</p>
+  </section>
+  <section data-market-panel="sell" hidden id="sell">
+    <div class="two market-sell-layout">
+      <form id="marketSellForm" class="panel market-form">
+        <h2>List one of your plants</h2><p class="sub">Choose a plant from your collection and tell buyers about it.</p>
+        <div id="noMarketPlants" class="empty" hidden>You don't have any plants yet. <a href="add-profile.html">Create a plant profile</a> first.</div>
+        <label for="marketPlant">Choose your plant *</label><select id="marketPlant" name="plant"></select>
+        <label for="marketStage">Current growth stage *</label><p class="field-hint">Choose the stage that best describes the plant today. Not every plant goes through every stage.</p><select id="marketStage" name="stage"><option>Seed &amp; Germination</option><option>Seedling</option><option>Vegetative</option><option>Budding</option><option>Flowering</option><option>Fruiting &amp; Ripening</option></select>
+        <label for="marketPrice">Selling price (NPR) *</label><input id="marketPrice" name="price" type="number" min="1" step="1" placeholder="e.g. 500" required>
+        <label for="marketLocation">Your area</label><input id="marketLocation" name="location" placeholder="e.g. Lalitpur">
+        <label for="marketDescription">About this plant</label><textarea id="marketDescription" name="description" rows="4" placeholder="Describe its condition, care needs and anything buyers should know..."></textarea>
+        <label for="marketPhoto">Listing photo (optional)</label><input id="marketPhoto" name="photo" type="file" accept="image/*">
+        <p class="err" id="marketErr"></p><button class="btn" type="submit">Publish listing</button>
+      </form>
+      <aside class="panel market-guidelines"><h2>Before you list</h2>
+        <ul>
+          <li>Use a clear, recent photo of the actual plant.</li>
+          <li>Choose the growth stage that best describes it today.</li>
+          <li>Be honest about its condition and care requirements.</li>
+          <li>Set a fair price and include your general area.</li>
+          <li>Only list plants you are comfortable rehoming.</li></ul><div class="market-note"><b>About buyer interest</b><p>Buyers can express interest in a listing. This prototype records interest locally; it does not send messages or notify sellers yet.</p></div></aside>
+    </div>
+  </section>
+  <section data-market-panel="my" hidden><h2 class="section-heading">Your plant listings</h2><div id="myListings"></div></section>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
